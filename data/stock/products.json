@@ -218,7 +218,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:44:04.404Z",
       "updatedAt": "2026-09-22T09:52:18.658Z",
-      "uncostedReceives": 19,
+      "uncostedReceives": 20,
       "costedReceives": 0
     },
     {
@@ -309,7 +309,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:37:28.430Z",
       "updatedAt": "2026-09-22T09:52:47.218Z",
-      "uncostedReceives": 56,
+      "uncostedReceives": 57,
       "costedReceives": 0
     },
     {
@@ -361,7 +361,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:38:41.371Z",
       "updatedAt": "2026-09-22T09:53:28.623Z",
-      "uncostedReceives": 45,
+      "uncostedReceives": 46,
       "costedReceives": 0
     },
     {
@@ -400,7 +400,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:55.986Z",
       "updatedAt": "",
-      "uncostedReceives": 17,
+      "uncostedReceives": 18,
       "costedReceives": 0
     },
     {
@@ -677,6 +677,19 @@
       "costedReceives": 0
     },
     {
+      "sku": "MT-0061",
+      "name": "แกลลอน 20L.",
+      "unit": "ใบ",
+      "category": "อุปกรณ์",
+      "reorderPoint": 0,
+      "costAvg": 0,
+      "active": 1,
+      "createdAt": "2026-12-06T08:36:19.279Z",
+      "updatedAt": "",
+      "uncostedReceives": 1,
+      "costedReceives": 0
+    },
+    {
       "sku": "MT-0019",
       "name": "แกลลอน 2L.",
       "unit": "ใบ",
@@ -699,7 +712,7 @@
       "active": 1,
       "createdAt": "2026-09-18T04:59:59.935Z",
       "updatedAt": "",
-      "uncostedReceives": 4,
+      "uncostedReceives": 5,
       "costedReceives": 0
     },
     {
@@ -1179,6 +1192,12 @@
       "label": ""
     },
     {
+      "barcode": "2000000000640",
+      "sku": "MT-0061",
+      "packQty": 1,
+      "label": ""
+    },
+    {
       "barcode": "20000000015",
       "sku": "MT-0001",
       "packQty": 1,
@@ -1281,5 +1300,5 @@
       "label": ""
     }
   ],
-  "updatedAt": "2026-12-05"
+  "updatedAt": "2026-12-06"
 }
