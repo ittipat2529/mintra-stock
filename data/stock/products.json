@@ -10,7 +10,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:41:22.728Z",
       "updatedAt": "",
-      "uncostedReceives": 35,
+      "uncostedReceives": 36,
       "costedReceives": 0
     },
     {
@@ -62,7 +62,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:12.589Z",
       "updatedAt": "",
-      "uncostedReceives": 55,
+      "uncostedReceives": 57,
       "costedReceives": 0
     },
     {
@@ -244,7 +244,7 @@
       "active": 1,
       "createdAt": "2026-09-18T05:01:16.137Z",
       "updatedAt": "2026-09-22T09:52:38.339Z",
-      "uncostedReceives": 9,
+      "uncostedReceives": 10,
       "costedReceives": 0
     },
     {
@@ -452,7 +452,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:43:34.265Z",
       "updatedAt": "2026-09-22T09:54:18.836Z",
-      "uncostedReceives": 37,
+      "uncostedReceives": 38,
       "costedReceives": 0
     },
     {
@@ -1300,5 +1300,5 @@
       "label": ""
     }
   ],
-  "updatedAt": "2026-12-08"
+  "updatedAt": "2026-12-09"
 }
