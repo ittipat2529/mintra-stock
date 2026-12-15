@@ -62,7 +62,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:12.589Z",
       "updatedAt": "",
-      "uncostedReceives": 62,
+      "uncostedReceives": 63,
       "costedReceives": 0
     },
     {
@@ -127,7 +127,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:48:10.436Z",
       "updatedAt": "",
-      "uncostedReceives": 41,
+      "uncostedReceives": 42,
       "costedReceives": 0
     },
     {
@@ -140,7 +140,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:48:41.489Z",
       "updatedAt": "",
-      "uncostedReceives": 40,
+      "uncostedReceives": 41,
       "costedReceives": 0
     },
     {
@@ -322,7 +322,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:37:54.412Z",
       "updatedAt": "2026-09-22T09:52:59.615Z",
-      "uncostedReceives": 32,
+      "uncostedReceives": 33,
       "costedReceives": 0
     },
     {
@@ -361,7 +361,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:38:41.371Z",
       "updatedAt": "2026-09-22T09:53:28.623Z",
-      "uncostedReceives": 50,
+      "uncostedReceives": 51,
       "costedReceives": 0
     },
     {
@@ -439,7 +439,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:40.907Z",
       "updatedAt": "2026-09-22T09:54:08.037Z",
-      "uncostedReceives": 6,
+      "uncostedReceives": 7,
       "costedReceives": 0
     },
     {
@@ -1300,5 +1300,5 @@
       "label": ""
     }
   ],
-  "updatedAt": "2026-12-14"
+  "updatedAt": "2026-12-15"
 }
