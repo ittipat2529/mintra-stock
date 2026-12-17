@@ -10,7 +10,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:41:22.728Z",
       "updatedAt": "",
-      "uncostedReceives": 37,
+      "uncostedReceives": 38,
       "costedReceives": 0
     },
     {
@@ -23,7 +23,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:41:45.021Z",
       "updatedAt": "",
-      "uncostedReceives": 25,
+      "uncostedReceives": 26,
       "costedReceives": 0
     },
     {
@@ -62,7 +62,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:12.589Z",
       "updatedAt": "",
-      "uncostedReceives": 64,
+      "uncostedReceives": 65,
       "costedReceives": 0
     },
     {
@@ -400,7 +400,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:55.986Z",
       "updatedAt": "",
-      "uncostedReceives": 19,
+      "uncostedReceives": 20,
       "costedReceives": 0
     },
     {
@@ -413,7 +413,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:43:10.106Z",
       "updatedAt": "",
-      "uncostedReceives": 7,
+      "uncostedReceives": 8,
       "costedReceives": 0
     },
     {
@@ -426,7 +426,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:43:24.929Z",
       "updatedAt": "",
-      "uncostedReceives": 26,
+      "uncostedReceives": 27,
       "costedReceives": 0
     },
     {
@@ -452,7 +452,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:43:34.265Z",
       "updatedAt": "2026-09-22T09:54:18.836Z",
-      "uncostedReceives": 41,
+      "uncostedReceives": 42,
       "costedReceives": 0
     },
     {
@@ -673,7 +673,7 @@
       "active": 1,
       "createdAt": "2026-09-18T04:59:24.586Z",
       "updatedAt": "",
-      "uncostedReceives": 4,
+      "uncostedReceives": 5,
       "costedReceives": 0
     },
     {
@@ -1300,5 +1300,5 @@
       "label": ""
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
