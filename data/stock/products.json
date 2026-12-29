@@ -10,7 +10,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:41:22.728Z",
       "updatedAt": "",
-      "uncostedReceives": 41,
+      "uncostedReceives": 42,
       "costedReceives": 0
     },
     {
@@ -36,7 +36,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:42:00.839Z",
       "updatedAt": "",
-      "uncostedReceives": 39,
+      "uncostedReceives": 40,
       "costedReceives": 0
     },
     {
@@ -140,7 +140,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:48:41.489Z",
       "updatedAt": "",
-      "uncostedReceives": 51,
+      "uncostedReceives": 52,
       "costedReceives": 0
     },
     {
@@ -244,7 +244,7 @@
       "active": 1,
       "createdAt": "2026-09-18T05:01:16.137Z",
       "updatedAt": "2026-09-22T09:52:38.339Z",
-      "uncostedReceives": 10,
+      "uncostedReceives": 11,
       "costedReceives": 0
     },
     {
@@ -309,7 +309,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:37:28.430Z",
       "updatedAt": "2026-09-22T09:52:47.218Z",
-      "uncostedReceives": 74,
+      "uncostedReceives": 75,
       "costedReceives": 0
     },
     {
@@ -322,7 +322,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:37:54.412Z",
       "updatedAt": "2026-09-22T09:52:59.615Z",
-      "uncostedReceives": 38,
+      "uncostedReceives": 39,
       "costedReceives": 0
     },
     {
@@ -335,7 +335,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:38:12.741Z",
       "updatedAt": "2026-09-22T09:53:07.940Z",
-      "uncostedReceives": 52,
+      "uncostedReceives": 53,
       "costedReceives": 0
     },
     {
@@ -361,7 +361,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:38:41.371Z",
       "updatedAt": "2026-09-22T09:53:28.623Z",
-      "uncostedReceives": 57,
+      "uncostedReceives": 58,
       "costedReceives": 0
     },
     {
@@ -413,7 +413,7 @@
       "active": 1,
       "createdAt": "2026-09-22T09:43:10.106Z",
       "updatedAt": "",
-      "uncostedReceives": 8,
+      "uncostedReceives": 9,
       "costedReceives": 0
     },
     {
@@ -1300,5 +1300,5 @@
       "label": ""
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }
